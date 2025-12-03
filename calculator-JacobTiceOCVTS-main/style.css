@@ -1,0 +1,13 @@
+table{
+    margin:20vh auto;
+}
+td,tr{
+    border: 1px solid lightcoral;
+    width: 12vw;
+    height:8vh;
+    margin:0px;
+}
+button {
+    width:100%;
+    height:100%;
+}

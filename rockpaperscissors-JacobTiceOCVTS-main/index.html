@@ -1,0 +1,35 @@
+<!DOCTYPE html> <!-- Opening HTML structure and linking tags -->
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Rock Scissors Paper</title>
+        <link href ="style.css" rel="stylesheet"/>
+    </head>
+<body>
+    <main>
+        <table> <!-- Table where the game resides -->
+            <tr><!-- each player choice gets a button, the player and computer choice are displayed by an image using the onclick attribute to trigger a function, and each players score is tracked below all of this. -->
+                <td class="buttons"><button onclick="getPlayerChoice('rock')" id="rock">Rock</button></td>
+                <td rowspan="3" id="userImg"><img id='pChoiceImg' src="images/transparent.png"></td>
+                <td rowspan="3" id="compImg"><img id='cChoiceImg' src="images/transparent.png"></td>
+            </tr>
+            <tr><td class="buttons"><button onclick="getPlayerChoice('paper')" id="paper">Paper</button></td></tr>
+            <tr><td class="buttons">
+                <button onclick="getPlayerChoice('scissors')" id="scissors">Scissors</button>
+                <button onclick="resetGame()" id="reset">Reset</button>
+            </td></tr>
+            <tr>
+                <td id="src">
+                    <a href="https://www.freepik.com/free-psd/hand-drawn-rock-formation_206468564.htm#fromView=keyword&page=1&position=30&uuid=bf37ba37-fdad-4ecd-b739-1e5408b74ab8&new_detail=true">Image by freepik</a><br>
+                    <a href="https://www.freepik.com/free-vector/bright-orange-scissors-illustration_395229383.htm#fromView=search&page=1&position=4&uuid=8762514f-f0ad-4e3c-a82f-fedc0c5fe846&new_detail=true">Image by brgfx on Freepik</a><br>
+                    Image by <a href="https://www.Freeimages.com">Freeimages.com</a>
+                </td>
+                <td colspan="1" id="p1S"></td>
+                <td colspan='2' id="p2S"></td>
+            </tr>
+        </table>
+        <div id="Winner"></div>
+    </main>
+<script src='script.js'></script>
+</body>
+</html>

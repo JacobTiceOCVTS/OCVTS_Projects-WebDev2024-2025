@@ -1,0 +1,490 @@
+/* This sets default styling */
+* {
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+/*Setting the background color */
+body {
+     background-color:#091D34;
+}
+/*This is the light blue section where we have our different player options */
+#Sidebar {
+    position: fixed;
+    width: 20vw;
+    height:100vh;
+    background-color:#2369B8;
+}
+/* This is a div surrounding the top half of the sidebar */
+#SidebarTop {
+    /* border:1px solid white; */
+    height:41vh;
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    justify-content: center;
+    border-bottom: 1px solid white;
+    margin-bottom:1vh;
+}
+/*This is a div surrounding the bottom half of the sidebar */
+#SidebarBot {
+    /* border:1px solid red; */
+    height:56vh;
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    justify-content: center;
+}
+#sidebar {
+    justify-content: center;
+    align-items: center;
+}
+/* This is a div containing the text "super tic tac toe" and this syles it */
+#title {
+    display:flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height:11vh;
+}
+/* This styles the "Tic Tac Toe" part of the title */
+#title div {
+    width:12vw;
+    height:5vh;
+    display:inline-block
+}
+/* This edits the "Super" part of the title */
+#title #Super {
+    display:block;
+    width:100%;
+    height:6vh;
+}
+/*This styles main points in the sidebar using the H1 tag */
+h1 {
+    display:inline-block;
+    color:white;
+    font-size:40px;
+    line-height:5vh;
+    text-align: center;
+    width:33%;
+    height:100%;
+}
+/*This is seperate styling for the "Super" part of the title */
+#Superh1 {
+    color: white;
+    font-size: 60px;
+    display:inline-block;
+    width:100%;
+    height:100%;
+    line-height: 6vh;
+}
+/* This is a div that contains the player name and character inputs */
+.namesCharBox {
+    /* border:1px solid white; */
+    width:100%;
+    height:19vh;
+    padding:0 2vw;
+    box-sizing: border-box;
+    display:flex;
+    justify-content: space-around;
+}
+/* This is more specific styling for the player names within the namesCharBox div */
+#nameBox {
+    width:9.5vw;
+    height:18vh;
+    display:inline-block;
+    /* border:1px solid white; */
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+}
+/* Styling for every div in the nameBox div */
+#nameBox div {
+    display:inline-block;
+    height:7vh;
+}
+/* Styles the character select */
+#charSelect {
+    display:inline-block;
+    width:4vw;
+    height:18vh;
+}
+/*This styles the inside of the character selection*/
+.innerCharSel{
+    /* border:1px solid white; */
+    width:4vw;
+    display:inline-block
+}
+/*This is the styling of the outside of the character selection (when it is not clicked) */ 
+#xCharacter, #oCharacter {
+    border: 3px solid black;
+    border-radius: 60px;
+    width: 70px;
+    height:70px;
+    text-align: center;
+    font-size:30px;
+}
+/* This is a div that contains the start and reset buttons */
+#buttonContainer {
+    display:flex;
+    width:20vw;
+    height:10vh;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+/* This styles every div that is within the button container */
+#buttonContainer div {
+    display:inline-block;
+    width:8vw;
+    height:6vh;
+    margin:0;
+}
+/*This styles the line of text that tells you what board you must play in*/
+#placement {
+    width:20vw;
+    height:4vh;
+    line-height: 4vh;
+    font-size:1.25em;
+    text-align: center;
+    color:white;
+}
+/* This styles our primary  buttons */
+#resetbtn, #startbtn, #resetScore,#CPUbtn {
+    width:8vw;
+    height:6.5vh;
+    border-radius:35px;
+    color:white;
+    background-color:#133863;
+    border:4px solid white;
+    font-size:1.5em;
+    font-weight: bold;
+    cursor:pointer;
+}
+/* This styles the start and reset buttons when you hover */
+#buttonContainer button:hover {
+    box-shadow:0px 0px 1px 1px #133863;
+}
+/*This sets the sizing of the three boxes in the scoreboard equally*/
+#scoreboard {
+    width:20vw;
+    height:21vh;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+}
+/* This styles everything within the scoreboard */
+#scoreboard * {
+    box-sizing: border-box;
+}
+/*This styles the inner portion of the scoreboard*/
+.scoreboardItem {
+    width:6vw;
+    height:8vh;
+    color:rgb(255, 255, 255);
+    font-size:16px;
+    text-align:center;
+    border:1px solid white;
+    line-height:8vh;
+}
+/* This styles our winner declaration */
+ #winnerStatus {
+    font-size:2em;
+    text-align: center;
+    color:white;
+    width:20vw;
+    height:4vh;
+}
+/* This div contains the reset score button */
+#resetScoreDiv {
+    width:8.5vw;
+    height:7vh;
+    padding:4px;
+    border:none;
+}
+
+#slider{
+    height:5vh;
+    width:15vw;
+}
+#sliderNum{
+    filter:contrast(80) brightness(50%)
+}
+
+
+#colorDisplay{
+    background-color:#2369B8;
+    height:2vh;
+    width:10vw;
+    color:white;
+    border:solid white 2px;
+    text-align: center;
+}
+
+/* This sets the board to a 3x3 grid */
+.grid_container {
+    display:grid;
+    grid-template-rows:repeat(3, 1fr);
+    grid-template-columns:repeat(3, 1fr);
+    width:45vw;
+    position:absolute;
+    top:5vh;
+    left:35vw;
+}
+/* Character inside of the 3x3 grid */
+.grid_item {
+    border:2px solid white;
+    width:15vw;
+    height:30vh;
+    color:rgb(255, 255, 255);
+    font-size:10vw;
+    text-align:center;
+    line-height: 30vh;
+}
+/* If the board is open, it will apply this styling */
+.openBoard {
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    justify-content: center; /*centers horrizontaly */
+    align-items: center; /*centers veritcaly */
+}
+/*This is the styling for the smaller boards */
+.innerGrid {
+    display:inline-block;
+    border:1px solid #2369B8;
+    width:5vw;
+    height:10vh;
+    margin:0;
+    font-size:4vw;
+    line-height: 10vh;
+}
+/*This is a lightbox to tell players how to play the game */
+#instructions{
+    background-color: white;
+    width:45vw;
+    height:35vh;
+    font-size:36px;
+    text-align: center;
+    padding:25px;
+    border-radius:30px;
+}
+/* Lightbox container */
+#instructions-container{
+    position:absolute;
+    top:0;
+    left:0;
+    height:100%;
+    width:100%;
+    background-color:rgba(255,255,255,10%);
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    visibility:visible;
+    z-index:100;
+}
+/* These ID's start the screen blurred, however they unblur after the instructions are closed */
+#blurred1{
+    filter:blur(1.5rem);
+}
+#blurred2{
+    filter:blur(1.5rem);
+}
+
+/************************** COLORS & IMAGES *********************/
+#h1-1, #h1-3, #winnerStatus {
+    color:#133863; 
+}
+#h1-2 {
+    color: white;
+}
+#winnerStatus {
+    border-color:white;
+}
+#pnames1 {
+    color:white;
+    font-size: 26px;
+}
+#pnames2 {
+    color:#133863;
+    font-size: 26px;
+}
+#pcharacters1 {
+    color:#133863;
+}
+#pcharacters2 {
+    color:white;
+}
+input[type=text] { /*the styling tag to style the inputs where you can put text, w3schools stated that the extra bit after input styles the text inside of the input */
+    border: 3px solid rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border-radius: 6px;
+}
+#close{ /*button used to close the lightbox */
+    height:6vh;
+    width:12vw;
+    border-radius:30px;
+    font-size:1.5rem;
+    margin-top:2vh;
+    border: none;
+    background-color: #2369B8;
+    color: #fff;
+    cursor:pointer;
+}
+#close:hover {
+    background-color: #133863;
+    color: rgb(194, 197, 201);
+}
+
+
+
+#tttgrid{ /*this is the board that you play on */
+    filter:blur(1.5rem); /*the board starts blurred and unblurs when you start the game */
+    color: white;
+}
+
+#slider {
+    text-align: center;
+}
+#slider h3 {
+    color: #fff;
+}
+
+#colorBtn {
+    border-radius: 1000px;
+    cursor:pointer;
+    background-color:#133863;
+    border:2px solid white;
+    color: white;
+}
+
+#rndmColor {
+    border-radius: 1000px;
+    cursor:pointer;
+    background-color:#133863;
+    border:2px solid white;
+    color: white;
+}
+
+#numbervalues {
+    color: white;
+    margin-top: .4vh;
+}
+
+#CPUgrid{
+    width:100%;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 1fr;
+    display:flex;
+    justify-content:center;
+
+}
+#cpuDec{
+
+}
+@media(max-width:580px){ /*allows for that when the webpage gets a specific height and width itll change parts of the page this particularly is for a phone */
+* {
+    margin:0;
+}
+.grid_container {
+    position:fixed;
+    left:40px;
+    top:3px;
+}
+.grid_item {
+    width:27vw;
+    height:16vh;
+}
+.innerGrid {
+    width:9vw;
+    height:5vh;
+}
+#instructions{
+        font-size:2vh;
+    }
+#close{
+    height:4vh;
+    width:20vw;
+    margin-top: 0vh;
+}
+#flexbox{
+max-height:50vh;
+display:flex;
+float:bottom; /*moves the selected things to the bottom of the screen */
+overflow:hidden;
+margin-top:50vh;
+width:100vw;
+}
+.names{
+    float:left;
+}
+.chars{
+float:left;
+}
+#scoreboard{
+    margin-top:51vh;
+    width:100vw;
+}
+#pcharacters1{
+    margin-top:-5vh;
+}
+#pcharacters2{
+    margin-top:-5vh;
+    margin-left:3vw;
+}
+#startbtn{
+width:25vw;
+height:5vh;
+}
+#resetbtn{
+width:25vw;
+height:5vh;
+}
+
+#cselect{
+    visibility: hidden; /*the selected items hidden unless another change occurs */
+}
+#winnerStatus{
+    overflow:hidden;
+    width:40vw;
+    margin-right:30vw;
+    font-size: 3vh;
+    margin-top:2vh;
+}
+.namesBox {
+    /* border:1px solid white; */
+    display:inline-block;
+    position:relative;
+}
+#charSelect {
+    margin:0;
+    float:right;
+    width:30vw;
+    height:12vh;
+    /* border:1px solid white; */
+}
+#charSelect h3 {
+    margin:0;
+}
+.innerCharSel {
+    /* border:1px solid white; */
+    width:14vw;
+    height:12vh;
+    display:inline-block
+}
+h1 {
+    display:inline-block;
+    color:white;
+    font-size:40px;
+    border:1px solid white;
+    width:14vw;
+}
+h2, h3{
+    color:white;
+}
+#Superh1 {
+    color: white;
+    margin-top: 1vh;
+    font-size: 60px;
+    display:inline-block;
+    width:34vw;
+}
+}

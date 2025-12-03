@@ -1,0 +1,330 @@
+/* styles.css contains styling for the vast majority of all styles */
+
+
+header {
+    width:100%;
+    height:10vh;
+    background:var(--secbg);
+    text-align:left;
+    line-height: 10vh;
+    font-size:2rem;
+}
+
+header * {
+    padding:0 1vw;
+    user-select:none;
+    /* user selected stops the user from being able to highlight elements with the mouse */
+}
+
+/* headings in the header are inline-block so they can be placed side by side */
+header h1, header h2 {
+    display:inline-block;
+    height:10vh;
+    margin:0;
+}
+
+/* nav floats right to seperate itself from the title */
+nav {
+    height:10vh;
+    float:right;  
+}
+
+/* gamebox contains the game and the info, uses calc function to center itself and has border radius on the bottom corners */
+#gameBox {
+    max-width:34.6vw;
+    max-height:72vh;
+    background-color:var(--accent);
+    position:fixed;
+    left:calc(50% - 18vw);
+    top:calc(50% - 32vh);
+    border-radius:0 0 15px 15px;
+    border:2px solid var(--accent);
+}
+
+/* the board contains all the game squares and sits in the upper half of the gameBox, uses grid to align the boxes */
+#board {
+    max-height:64vh;
+    aspect-ratio:1;
+    max-width:88vw;
+    background-color: var(--secbg);
+    display:grid;
+    grid-template: repeat(8, 1fr) / repeat(8, 1fr)
+}
+
+/* infobox sits at the bottom of gameBox and contains information on the game, has a gradient background, and uses flexbox */
+#infoBox {
+    width:100%;
+    height:8vh;
+    background: rgb(33,131,66);
+    background: linear-gradient(141deg, rgba(33,131,66,1) 0%, rgba(23,217,126,1) 50%, rgba(33,131,66,1) 100%);
+    border-radius:0 0 15px 15px;
+    border-top:2px solid var(--accent);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    align-items:center;
+    font-size:1.5rem;
+    
+}
+
+#currentPlayer {
+    width:40%;
+    height:100%;
+    /* outline:1px solid black; */
+    font-size:80%;
+    display:flex;
+    align-items: center;
+    text-align:center;
+} 
+
+#resign {
+    width:40%;
+    height:80%;
+    outline:1px solid black;
+    font-size:60%;
+    background:var(--mainbg);
+    border:none;
+    border-radius:min(8vh, 8vw);
+    color:var(--alttext);
+    cursor:pointer;
+    
+}
+
+#resign:hover {
+    filter:drop-shadow(0px 0px 3px var(--mainbg));
+    transition:filter 150ms ease;
+}
+
+#resign:active {
+    filter:drop-shadow(0px 0px 3px var(--accent));
+    transition:filter 150ms ease;
+}
+
+/* squares are aspect ratio 1 and each square has a corresponding object that updates its styling via javascript and the use of the classes below */
+.squares {
+    max-height:8vh;
+    aspect-ratio:1;
+    max-width:calc(88vw/8);
+    text-align: center;
+    font-size:1.5rem;
+    transition:outline 150ms ease;
+    user-select: none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* images can only take up 85% of either dimension */
+.squares img {
+    
+    max-width:85%; 
+    max-height:85%;
+}
+
+.squares:hover {
+    z-index:1;
+    outline:2px solid var(--accent);
+    border-radius:4px;
+}
+
+/* contains styling for the game squares and pieces */
+
+.lightbg {
+    background: white;
+}
+
+.darkbg {
+    background:black;
+}
+
+.light {
+    color:white;
+}
+
+.dark {
+    color:black;
+}
+
+.selected {
+    z-index:1;
+    outline:2px solid var(--accent);
+    border-radius:4px;
+}
+
+.check {
+    z-index:1;
+    outline:2px solid red;
+    border-radius:4px;
+}
+
+.test {
+    z-index:5;
+    background-color:rgb(33,131,66)
+}
+
+#promotion {
+    height:16vh;
+    aspect-ratio:1;
+    position:fixed;
+    left:calc(50% - 16vw);
+    top:calc(50% - 16vh);
+    background-color:var(--secbg);
+    /* border-radius:15px; */
+    border:2px solid var(--accent);
+    display:grid;
+    grid-template: repeat(2, 1fr) / repeat(2, 1fr)
+}
+
+/* Tutorial Page */
+
+/* tutorial nav is positioned fixed and to the left of the content, allowing to link between sections */
+#tutorialNav {
+    width:16vw;
+    height:75vh;
+    background-color:var(--secbg);
+    position:fixed;
+    left:6vw;
+    top:17vh;
+    display:flex;
+    flex-flow:column wrap;
+    justify-content: space-evenly;
+    align-items:center;
+}
+
+#tutorialNav p {
+    font-size:2rem;
+    text-align:center;
+    height:100%;
+}
+
+
+#tutoiralNav a {
+    width:100%;
+    height:calc(75vh/4);
+    text-align:center;
+    cursor:pointer;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+#tutorialBody {
+    width: 65vw;
+    position:absolute;
+    right:8vw;
+    top:17vh;
+    padding:16px 16px 8vh;
+}
+
+#tutorialBody * {
+    color:var(--alttext);
+    font-size:1.5rem;
+
+}
+
+#tutorialBody h2 {
+
+    font-size:3rem;
+    text-align:center;
+}
+
+#tutorialBody h3 {
+    font-size:2.25rem;
+    scroll-margin-top:12vh; /* Ensures proper spacing when scrolling to this element */
+}
+
+#tutorialBody dl {
+    padding-bottom:40px
+}
+
+#tutorialBody dd {
+    all:revert;
+}
+
+#video {
+    width:100%;
+    height:auto;
+    display:flex;
+    justify-content: center;
+    flex-flow:row wrap;
+}
+
+#video iframe {
+    width:48vw;
+    height:50vh;
+}
+
+#video p {
+    text-align:center;
+    width:48vw;
+    font-size:1rem;
+}
+
+#video a {
+    all:revert;
+    color:var(--alttext)
+}
+
+/* Media query for screens with a maximum width of 768px */
+@media only screen and (max-width: 768px) and (orientation:portrait) {
+
+    * {
+        font-size:1.25rem;
+    }
+
+    #gameBox {
+        max-width:90%;
+        left:5vw;
+        top:calc(50% - 32vh)
+    }
+
+    #infoBox {
+        max-width:100%;
+        height:24vh;
+    }
+
+    #tutorialNav {
+        display:none;
+    }
+    
+    #tutorialBody {
+        width:90vw;
+        right:1.5vw;
+    }
+
+    #tutorialBody * {
+        width:100%;
+        text-align:center;
+
+    }
+
+    #tutorialBody p {
+        font-size:1rem;
+    }
+
+    #tutorialBody dl {
+        list-style-type: none;
+        padding: 0;
+    }
+
+    #tutorialBody dt {
+        font-size:1.25rem;
+    }
+
+    #tutorialBody dd {
+        margin-left: 0px;
+    }
+
+    #tutorialBody h3 {
+        font-size:1.5rem;
+    }
+    #tutorialBody li {
+        max-width:80vw;
+    }
+    #video iframe{
+        width:90vw;
+        max-height: 30vh;
+    }
+    #video p {
+        width:90vw;
+    }
+}

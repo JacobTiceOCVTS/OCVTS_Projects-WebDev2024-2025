@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html id = "html">
+<head> <!--head tag that shows where the top of the document begins-->
+    <meta charset="utf-8"><!--name of the page in the tab-->
+        <meta name="viewport" content="width=device-width">
+            <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"> <!--this allows for the image inside of the tab to change to whatevers linked in the pngs tab-->
+            <title>Super Tic Tac Toe</title>
+            <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+            <link href="landingstyle.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    
+    <header>
+        <h1>Super Tic Tac Toe</h1>
+    </header>
+    <main>
+        <table>
+            <tr>
+                <td>Description</td>
+                <td></td>
+                <td>Development</td>
+            </tr>
+        </table>
+        <div id="Desc">
+            The purpose of Super Tic Tac Toe is to be an enjoyable game riddled with strategy and pain as either you or your opponent struggle to play the game correctly and or forget which box to play in. All in all Super Tic Tac Toe is an upgraded version of the game Tic Tac Toe, the way its played is there 9 big boards and 9 little spaces inside of those big boards. Our website allows the game to be played without the need of a whiteboard or paper. Also our game allows the players to know where their next move is by showing it on the side navigation. Our website is suited for anyone that would desire to play Super Tic Tac Toe because we made it very well and all known bugs have been removed. Includes easter eggs and it runs very well.
+        </div>
+        <div id="startGame"><a href="game.html" alt="Link to Game">Let's Play!</a></div>
+        <div id="Dev">
+            The Index is inspired from Jacob's Tic Tac Toe project code, simply using grids of divs for the board. Sidebar is used for the game settings and control. CSS was done by mostly by Ivan, consisting of coloring, positioning, and other styles that we thought created a pleasant User Interface. The JavaScript was of course the hardest part, just allowing players to play in any space was a challenge in the start. We ended up with a solution that uses 9 board objects that each have 9 numbered spaces where the data can be stored. Another challenge we faced was trying to get forced boards to work, where players can only play in the correct board. Finally the win condition uses a combination of the board and other arrays that make it easy to iterate through each win condition in each board and allow us to see when someone has won a board and which one it was. Resetting the game uses HTML constructors to recreate the board from scratch. Scoring and other simple mechanics were reused from previous projects
+        </div>
+    </main>
+    <footer>
+        <!-- <div id="lightbox" class="visible" onclick="closeOpenLandingLightbox('All')"> -->
+
+        <!-- </div> -->
+        <div>&copy; 2025 OCVTS comp sci</div>
+    </footer>
+</body>
+<script src="landingScript.js"></script>
+<script src="script.js"></script>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <meta name="author" content="Jacob Tice">
+        <title>Image Gallery</title>
+        <link href="style.css" rel="stylesheet" type="text/css" />
+    </head>
+    <body>
+        <header>
+            <div class="triangle"></div>
+        </header>
+        <main>
+            <h1>My Image Gallery</h1>
+            <!-- Will contain the images that will be scaled for the gallery -->
+            <div id="gallery-container">
+                <figure>
+                    <img src="images/parrot.JPG" alt="placeholder image 1">
+                    <figcaption>Image 1</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/Resized_20230825_102100.jpeg" alt="placeholder image 2">
+                    <figcaption>Image 2</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/Cliffhanger.jpg" alt="placeholder image 3">
+                    <figcaption>Image 3</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/River.jpg" alt="placeholder image 3">
+                    <figcaption>Image 4</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/Kitty.jpg" alt="placeholder image 3">
+                    <figcaption>Image 5</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/Rain.JPG" alt="placeholder image 3">
+                    <figcaption>Image 6</figcaption>
+                </figure>
+            </div>
+            <div id="lightbox" class="hidden">
+                <div class="lightbox-content">
+                    <button id="prev"> &lt;</button>
+                    <img id="lightbox-img" src="" alt="">
+                    <button id="next"> &gt;</button>
+                </div>
+            </div>
+        </main>
+        <footer></footer>
+        <script src="script.js"></script>
+    </body>
+</html>

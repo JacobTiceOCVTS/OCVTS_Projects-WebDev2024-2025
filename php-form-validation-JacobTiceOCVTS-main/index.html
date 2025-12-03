@@ -1,0 +1,94 @@
+ <!--/* DO NOT DELETE THIS COMMENT
+    To run php in codespaces after file is converted to php.
+    Open terminal
+    Type: php -S localhost:8000
+    Hit enter
+    If it does not open in browser, go to new tab and type URL http://localhost:8000/index.php
+*/-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="PHP Form Validation">
+        <meta name="author" content="Name">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PHP Forms</title>
+        
+        <link href="style.css" rel="stylesheet">
+        
+        
+    </head>
+ <body>
+    <div id="formBox">
+        <h1>User Profile Form</h1>
+        <form id="form">
+
+            <label for="username">Username:</label>
+            <input id="username" name="username" type="text">
+            <h5>Requirements: Must be atleast 3 character in length</h5>
+            <br>
+            <label for="email">Email:</label>
+            <input id="email" name="email" type="text">
+            <h5>Requirements: Must be a valid email</h5>
+            <br>
+            <label for="num">Phone Number:</label>
+            <input id="phone" name="num" type="tel">
+            <h5>Requirements: Must be in the format 123-456-7890</h5>
+            <br>
+            <label for="pass">Password:</label>
+            <input id="password" name="pass" type="password">
+            <h5>Requirements: Must be 8 characters in length and contain 1 uppercase, lowercase, number, and Special Char</h5>
+            <br>
+            <label for="conf">Confirm Password:</label>
+            <input id="confirm-password" name="conf" type="password">
+            <h5>Requirements: Must match password</h5>
+            <br>
+
+        </form>
+        <div>
+            <button id="submit">Submit</button>
+            <div id="error"></div>
+        </div>
+    </div>
+            
+        <!-- Task 1: Username - Minimum 3 characters -->
+        <!-- Create a text input for the username with the id 'username' -->
+        <!-- Requirement: Minimum 3 characters -->
+
+        
+
+        <!-- Task 2: Email - Must be a valid email format -->
+        <!-- Create an email input with the id 'email' -->
+        <!-- Requirement: Must be a valid email address -->
+        
+     
+
+        <!-- Task 3: Phone Number - 10 digits in 123-456-7890 format -->
+        <!-- Create a text input for the phone number with the id 'phone' -->
+        <!-- Requirement: 10 digits in the format 123-456-7890 -->
+        
+     
+
+        <!-- Task 4: Password - Minimum 8 characters, 1 uppercase, 1 lowercase, 1 number, 1 special character -->
+        <!-- Create a password input with the id 'password' -->
+        <!-- Requirement: At least 8 characters, including 1 uppercase letter, 1 lowercase letter, 1 number, and 1 special character -->
+   
+     
+
+        <!-- Task 5: Confirm Password - Must match Password -->
+        <!-- Create a password input for password confirmation with the id 'confirm-password' -->
+        <!-- Requirement: Must match the Password field -->
+      
+     
+
+        <!-- Task 6: Error Message Container -->
+        <!-- Create a div to display error messages with the id 'error-message' -->
+        
+
+        <!-- Submit Button -->
+
+     
+    <script src="script.js"></script>
+    </body>
+</html>

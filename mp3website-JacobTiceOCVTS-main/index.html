@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>PlayChess!</title>
+        <link rel="stylesheet" href="menu.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <h1>PlayChess!</h1>
+        </header>
+        <body>
+            <div id="Description" class="articles">Chess is a game in which there are two opposing teams, black and white, that play on a board. This board is made up of 8 by 8 checkered grid squares. Each team controls 16 pieces including 8 pawns, 2 rooks, 2 knights, 2 bishops, a queen, and a king. This page includes a landing page(this page) with background information on the creative process behind this page. Furthermore there is the game page containing a function chess board with appropriate restrictions and detections. Finally there is a tutorial page that will explain how each piece can move and how to win the game as well as a video explaining chess notation which is the form of recording moves through writing. The game is meant to be used by two people on one local device. </div>
+            <div id="Background" class="articles">I made this website inspired by playing chess since elementary school starting with my father eventually playing in clubs and against friends as well. I think everyone should try to play chess at some point in their lifetime, even if its just to learn the fundamentals. I faced <i>several</i> challenges while created this website, not only with the game either. In particular if I was to highlight some of my most harrowing issues they are as follows. The game of course caused several persisting challenges that required a lot of time, often days, of work to fully resolve. Specifically the method of detecting check/checkmate. Similarly the media queries, specifically on the tutorial page, perplexed me while trying to develop responsive displays.</div>
+            <!-- Box containing buttons -->
+            <div id="buttonBox">
+                <a href="game.html"><button>Play</button></a>
+                <!-- description and background contain ashort description of the game and the background about development -->
+                <button onclick="toggleArticles('Description')">Description</button>
+                <button onclick="toggleArticles('Background')">Background</button>
+                <a href="tutorial.html"><button>Tutorial</button></a>
+            </div>
+        </body>
+        <script src="script.js"></script>
+    </body>
+</html>

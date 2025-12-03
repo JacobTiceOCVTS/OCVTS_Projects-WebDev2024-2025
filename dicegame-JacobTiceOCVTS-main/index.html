@@ -1,0 +1,38 @@
+<!-- basic html setup to link style.css and define properties of page -->
+<!DOCTYdivE html>
+<html lang="en" style="font-family:Arial, Helvetica, sans-serif">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Dice</title>
+        <link href="style.css" rel="stylesheet" type="text/css" />
+    </head>
+
+<!-- body contains the header of the page and the grid that contains all the game values -->
+<body>
+<header>
+    <!-- Header and Scores -->
+    <div id="Pscore">0</div>
+    <h1>Dice Game</h1>
+    <div id="Cscore">0</div>
+</header>
+<!-- Div that contains the gird and displays each value in its own square -->
+<div id="rolls" class="grid-container">
+<div class="griditem gridP">Player Die 1<p id="playerRoll1">0</p></div>
+<div class="griditem gridP">Player Die 2<p id="playerRoll2">0</p></div>
+<div class="griditem gridC">Computer Die 1<p id="computerRoll1" >0</p></div>
+<div class="griditem gridC">Computer Die 2<p id="computerRoll2">0</p></div>
+<div class="griditem gridP">Player Sum<p id="playerSum" >0</p></div>
+<div class="griditem gridP">Player is the <p id="playerWL">0</p></div>
+<div class="griditem gridC">Computer Sum<p id="computerSum">0</p></div>
+<div class="griditem gridC">Computer is the <p id="computerWL">0</p></div>
+</div>
+<!-- Button that rolls the dice -->
+<div class="buttondiv">
+    <button id="rollButton">Roll</button>
+</div>
+<!-- closing tags and script link -->
+<script src="script.js">
+</script>
+</body>
+</html>

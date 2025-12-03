@@ -1,0 +1,58 @@
+* { /* sets margin of everything to 0 and sets the font for the entire page */
+    margin:0px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+table {
+    /* makes the table take of the entire width of the screen */
+    display:inline-block;
+    width:100vw;
+    height:99vh;
+}
+
+img {
+    /* sets the size of the images using the width as a baseline, and shifts them to the left */
+    margin-left:7.5vw;
+    width:27vw;
+    height:auto;
+}
+#userImg, #compImg {
+    width:45.5vw; 
+    /* this sets the width of the images table data tags so they take up the remaining space */
+}
+.buttons {
+    width:9vw;
+}
+button {
+    width:100%;
+    height:16vh;
+    margin:3vh 0;
+}
+#p1S, #p2S {
+    /* uses line height and text align to center the text */
+    line-height:8vh;
+    text-align: center;
+    font-size:100px;
+}
+#Winner {
+    /* uses the position absolute tag to shift the winner sign to roughly the middle of the screen, its not exact because I wanted it to look nice not necessarily be dead center */
+    width:9vw;
+    height:16vh;
+    position:absolute;
+    top:42vh;
+    left:47vw;
+    line-height:16vh;
+    text-align: center;
+    font-size:240px;
+}
+button {
+    /* coloring and font deco for the page */
+    background-color:rgb(171, 255, 227);
+    border-radius: 200px;
+}
+body {
+    background-color: rgb(220, 255, 244);
+}
+#src {
+    font-size:14px;
+    height:8vh;
+}
